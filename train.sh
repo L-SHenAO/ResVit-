@@ -1,0 +1,1 @@
+python3 train.py --dataroot dataset/all_2 --name std_mean__all --gpu_ids 0 --model resvit_many --which_model_netG res_cnn --which_direction AtoB --lambda_A 100 --dataset_mode aligned --norm batch --pool_size 0 --output_nc 1 --input_nc 3 --loadSize 256 --fineSize 256  --niter 50  --niter_decay 50  --save_epoch_freq 5  --checkpoints_dir checkpoints/  --display_id 0  --lr 0.0002
